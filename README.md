@@ -1,2 +1,4 @@
-# Gesti-n-de-inventario-
-Sistema de gestión de inventario para el Trabajo por Cuenta Propia
+# -Gestión-de-inventario
+Mi primer repositorio 
+## -Descripción
+Sistema de gestión de inventario para mi trabajo como cuenta propia de útiles del hogar
